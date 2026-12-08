@@ -296,7 +296,7 @@
   root.adoptedStyleSheets = [sheet];
 
   const section = element('section', undefined, 'surface');
-  section.setAttribute('aria-label', 'Собрано · помощник покупок');
+  section.setAttribute('aria-label', 'Letual Finder · помощник покупок');
   const inner = element('div', undefined, 'wrap');
   section.append(inner);
   root.append(section);

@@ -214,6 +214,6 @@ if (import.meta.main) {
   const key = process.env.OPENROUTER_API_KEY?.trim();
   const selectedModel = process.env.OPENROUTER_MODEL?.trim() || model;
   createSearchServer({key, selectedModel}).listen(8731, '127.0.0.1', () => {
-    console.log(`Собрано · http://127.0.0.1:8731 · ${key ? selectedModel : 'добавьте OPENROUTER_API_KEY в .env'}`);
+    console.log(`Letual Finder · http://127.0.0.1:8731 · ${key ? selectedModel : 'добавьте OPENROUTER_API_KEY в .env'}`);
   });
 }

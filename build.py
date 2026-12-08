@@ -31,7 +31,7 @@ panel = panel.replace('/*__GIFT_STYLES_ART__*/', json.dumps(style_art))
 files = ('manifest.json','worker.js','КАК_ЗАПУСТИТЬ.txt')
 for name in files:
     shutil.copyfile(source / name, stage / name)
-output = Path(os.environ.get('LETUAL_BUILD_ARCHIVE', dist / f'sobrano-{version}.zip'))
+output = Path(os.environ.get('LETUAL_BUILD_ARCHIVE', dist / f'letual-finder-{version}.zip'))
 output.parent.mkdir(parents=True, exist_ok=True)
 with ZipFile(output, 'w', ZIP_DEFLATED) as archive:
     for name in sorted((*files, 'overlay.js')):

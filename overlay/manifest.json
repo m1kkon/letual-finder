@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Собрано — помощник покупок",
-  "version": "1.11.3",
+  "name": "Letual Finder",
+  "version": "1.11.4",
   "description": "Обрабатывает запросы помощника в штатном поиске letu.ru после активации расширения.",
   "permissions": ["activeTab", "scripting", "storage"],
   "host_permissions": ["http://127.0.0.1/*"],
